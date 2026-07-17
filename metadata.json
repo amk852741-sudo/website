@@ -1,0 +1,6 @@
+{
+  "name": "TR Games",
+  "description": "A premium gaming marketplace for buying and selling gaming accounts securely with an integrated escrow system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
